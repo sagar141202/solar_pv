@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0b1220;
+  --color-page: #0f172a;
+  --color-accent: #00d084;
+  --color-violet: #7c5cff;
+  --color-info: #3aa0ff;
+  --color-warning: #ffb020;
+  --color-danger: #ff4d6d;
+  --color-text: #e6eef8;
+  --color-muted: #9fb1c6;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+.glass-panel {
+  background-color: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
